@@ -1,0 +1,56 @@
+ * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: #ffffff;
+}
+        .inscription{
+             display: none; 
+        }
+    
+
+    .container {
+        padding: O;
+        margin: 0;
+        display: flex;
+        height: 100vh;
+      
+    }
+
+    .avatar {
+        display: flex;
+        flex: 1;
+        
+    }
+
+    .connexion {
+        display: flex;
+        flex: 1;
+        background: #36A37C;
+        align-items: center;
+        flex-direction: column;
+        gap: 60px;
+    }
+    .avatar{
+        display: flex;
+        justify-content: center;
+    }
+
+    .centre {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        color: #ffffff;
+        gap: 10px;
+        font-size: 2rem;
+
+    }
+
+    .bord {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }

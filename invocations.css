@@ -1,0 +1,85 @@
+
+
+.inv-liste-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.inv-liste-titre {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #1a3a2e;
+}
+
+.inv-liste-sous {
+    font-size: 0.82rem;
+    color: #36A37C;
+    font-weight: 500;
+    margin-top: 2px;
+}
+
+
+.inv-categorie {
+    margin-bottom: 8px;
+}
+
+.inv-cat-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: linear-gradient(135deg, #1a3a2e, #2d6e52);
+    border-radius: 10px;
+    margin-bottom: 4px;
+}
+
+.inv-cat-icone {
+    font-size: 1.2rem;
+}
+
+.inv-cat-label {
+    font-size: 0.9rem;
+    font-weight: 800;
+    color: #fff;
+    flex: 1;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.inv-cat-count {
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 12px;
+}
+
+
+.inv-ligne {
+    padding-left: 24px !important;
+    border-radius: 0 0 8px 8px;
+}
+
+.inv-ligne:last-child {
+    margin-bottom: 12px;
+}
+
+
+.inv-num {
+    background: rgba(54,163,124,0.15) !important;
+    font-size: 1.2rem !important;
+    font-weight: normal !important;
+    color: #1a1a1a !important;
+}
+
+
+.inv-cat-badge {
+    background: #1a3a2e !important;
+    font-size: 1.3rem !important;
+    font-weight: normal !important;
+}

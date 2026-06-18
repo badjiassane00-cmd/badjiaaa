@@ -1,0 +1,131 @@
+
+.noms-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+}
+
+
+.noms-bg-image {
+    position: absolute;
+    inset: 0;
+    background: url('images/nom.jpeg') center/cover no-repeat;
+    opacity: 0.22;
+    pointer-events: none;
+    z-index: 0;
+}
+
+
+.noms-header {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 32px 12px;
+    border-bottom: 2px solid rgba(54,163,124,0.25);
+    flex-shrink: 0;
+    background: rgba(255,255,255,0.6);
+    backdrop-filter: blur(4px);
+}
+
+.noms-col-titre {
+    font-size: 1.4rem;
+    font-weight: 900;
+    color: #36A37C;
+    letter-spacing: 2px;
+}
+
+.noms-col-signif {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #36A37C;
+    font-style: italic;
+}
+
+
+.noms-liste {
+    position: relative;
+    z-index: 1;
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px 32px 40px;
+    min-height: 0;
+}
+
+.noms-liste::-webkit-scrollbar { width: 5px; }
+.noms-liste::-webkit-scrollbar-thumb { background: #36A37C55; border-radius: 4px; }
+
+
+.noms-ligne {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(54,163,124,0.15);
+    gap: 20px;
+    transition: background 0.15s;
+    border-radius: 6px;
+}
+
+.noms-ligne:hover {
+    background: rgba(54,163,124,0.08);
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+
+.noms-gauche {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex: 1;
+}
+
+.noms-num {
+    min-width: 48px;
+    height: 48px;
+    background: #36A37C;
+    color: white;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    font-weight: 800;
+    flex-shrink: 0;
+    box-shadow: 0 2px 8px rgba(54,163,124,0.35);
+}
+
+.noms-texte {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.noms-trad {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+
+.noms-arabe {
+    font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+    font-size: 1.35rem;
+    color: #1a3a2e;
+    direction: rtl;
+    font-weight: 700;
+}
+
+
+.noms-fr {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a3a2e;
+    text-align: right;
+    min-width: 220px;
+    flex-shrink: 0;
+}

@@ -1,0 +1,214 @@
+{
+    "const HADITHS" : [
+        { "num": 1,  "titre": "Les intentions des actes",
+          "arabe": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى",
+          "fr": "Les actes ne valent que par les intentions, et chaque homme n'aura que ce qu'il a eu l'intention de faire. Ainsi, celui dont l'émigration était pour Allah et Son Messager, son émigration sera pour Allah et Son Messager; et celui dont l'émigration était pour quelque bien de ce monde qu'il voulait acquérir ou pour une femme qu'il voulait épouser, son émigration sera pour ce qu'il avait quitté son pays.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 2,  "titre": "Les piliers de l'islam",
+          "arabe": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللهُ وَأَنَّ مُحَمَّداً رَسُولُ اللهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَحَجِّ الْبَيْتِ， وَصَوْمِ رَمَضَانَ",
+          "fr": "L'Islam est bâti sur cinq piliers : témoigner qu'il n'y a de dieu qu'Allah et que Mouhammad est le Messager d'Allah, accomplir la prière, acquitter la Zakat, faire le pèlerinage à la Maison, et jeûner le mois de Ramadan.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 3,  "titre": "Les piliers de la foi",
+          "arabe": "بُنِيَ الإِسْلاַمُ عַلָى خַמْسٍ",
+          "fr": "L'islam est bâti sur cinq (piliers) : l'attestation qu'il n'y a de divinité qu'Allah et que Muhammad est Son messager, l'accomplissement de la prière, l'acquittement de la zakat, le pèlerinage à la Maison, et le jeûne du Ramadan. L'ange Jibrîl vint au Prophète ﷺ sous la forme d'un homme aux vêtements très blancs et aux cheveux très noirs, sans traces de voyage sur lui, et demanda : Qu'est-ce que l'islam ? Qu'est-ce que la foi ? Qu'est-ce que l'excellence spirituelle ? Quand viendra l'Heure ?",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 4,  "titre": "La création de l'être humain",
+          "arabe": "إِنَّ أَحَدَكُمْ يُجْمَعُ خَلْقُهُ فِي بَطْنِ أُمِّهِ أَرْبَعِينَ يَوْماً نُطْفَةً",
+          "fr": "Chacun de vous est rassemblé dans le ventre de sa mère en quarante jours sous forme de semence, puis en quarante jours sous forme de caillot de sang, puis en quarante jours sous forme de petite chair. Ensuite l'ange lui est envoyé et souffle en lui l'esprit, et il lui est ordonné d'écrire quatre choses : sa subsistance, sa durée de vie, ses actes et s'il sera malheureux ou heureux.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 5,  "titre": "L'innovation en religion",
+          "arabe": "مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ",
+          "fr": "Quiconque innove dans notre affaire (la religion) ce qui n'en fait pas partie, cela lui sera rejeté.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 6,  "titre": "Le licite et l'illicite",
+          "arabe": "إِنَّ الْحَلاَلَ بَيِّنٌ وَإِنَّ الْحَرَامَ بَيِّنٌ وَبَيْنَهُمَا أُمُورٌ مُشْتَبِهَاتٌ",
+          "fr": "Le licite est clair et l'illicite est clair, et entre les deux il y a des choses ambiguës que beaucoup de gens ne connaissent pas. Celui qui se préserve des choses ambiguës a préservé sa religion et son honneur, et celui qui tombe dans les choses ambiguës tombe dans l'illicite.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 7,  "titre": "La sincérité dans le conseil",
+          "arabe": "الدِّينُ النَّصِيحَةُ",
+          "fr": "La religion c'est la sincérité (le bon conseil). Nous demandâmes : Pour qui ? Il dit : Pour Allah, pour Son Livre, pour Son Messager, pour les dirigeants des musulmans et pour le commun des musulmans.",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 8,  "titre": "Les droits du musulman",
+          "arabe": "أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لاَ إِلَهَ إِلاَّ اللهُ",
+          "fr": "Il m'a été ordonné de combattre les gens jusqu'à ce qu'ils attestent qu'il n'y a de dieu qu'Allah et que Muhammad est le Messager d'Allah, qu'ils accomplissent la prière et s'acquittent de la Zakat. S'ils font cela, ils ont préservé de moi leur sang et leurs biens, sauf par le droit de l'Islam, et leur compte revient à Allah.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 9,  "titre": "Les interdits",
+          "arabe": "مَا نَهَيْتُكُمْ عَنْهُ فَاجْتَنِبُوهُ وَمَا أَمَرْتُكُمْ بِهِ فَأْتُوا مِنْهُ مَا اسْتَطَعْتُمْ",
+          "fr": "Ce que je vous ai interdit, évitez-le ; et ce que je vous ai ordonné, faites-en ce que vous pouvez. Ce qui a fait périr les nations qui vous ont précédés, c'est leurs nombreuses questions et leurs divergences avec leurs prophètes.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 10, "titre": "Le licite est suffisant",
+          "arabe": "إِنَّ اللهَ طَيِّبٌ لاَ يَقْبَلُ إِلاَّ طَيِّباً",
+          "fr": "Allah est bon et n'accepte que ce qui est bon. Allah a ordonné aux croyants ce qu'Il a ordonné aux Messagers. Il a dit : Ô Messagers, mangez de bonnes choses et agissez avec droiture. Et Il a dit : Ô croyants, mangez des bonnes choses que Nous vous avons accordées. Puis il a mentionné l'homme qui voyage longuement, hirsute et couvert de poussière, tendant ses mains vers le ciel en disant : Seigneur ! Seigneur ! Alors que sa nourriture est illicite, sa boisson illicite, son vêtement illicite et qu'il s'est nourri d'illicite. Comment donc sa prière serait-elle exaucée ?",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 11, "titre": "Abandonner le doute",
+          "arabe": "دَعْ مَا يَرِيبُكَ إِلَى مَا لاَ يَرِيبُكَ",
+          "fr": "Laisse ce qui te fait douter pour ce qui ne te fait pas douter. Car la vérité est source de sérénité et le mensonge est source de doute.",
+          "source": "Rapporté par At-Tirmidhi et An-Nasaï" },
+
+        { "num": 12, "titre": "Délaisser l'inutile",
+          "arabe": "مِنْ حُسْنِ إِسْلاَمِ الْمَرْءِ تَرْكُهُ مَا لاَ يَعْنِيهِ",
+          "fr": "Parmi la beauté de l'islam d'une personne, c'est de délaisser ce qui ne la concerne pas.",
+          "source": "Rapporté par At-Tirmidhi et Ibn Mâja" },
+
+        { "num": 13, "titre": "L'amour pour son frère",
+          "arabe": "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+          "fr": "Aucun d'entre vous n'est (vraiment) croyant tant qu'il n'aime pas pour son frère ce qu'il aime pour lui-même.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 14, "titre": "L'inviolabilité du sang",
+          "arabe": "لاَ يَحِلُّ دَمُ امْرِئٍ مُسْلِمٍ إِلاَّ بِإِحْدَى ثَلاَثٍ",
+          "fr": "Il n'est pas licite de verser le sang d'un musulman sauf dans l'un des trois cas : l'homme marié adultère, vie pour vie (meurtre), et celui qui abandonne sa religion en se séparant de la communauté.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 15, "titre": "Les bonnes paroles",
+          "arabe": "مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْراً أَوْ لِيَصْمُتْ",
+          "fr": "Que celui qui croit en Allah et au Jour dernier dise une bonne parole ou qu'il se taise. Que celui qui croit en Allah et au Jour dernier honore son voisin. Que celui qui croit en Allah et au Jour dernier honore son hôte.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 16, "titre": "Ne pas se mettre en colère",
+          "arabe": "لاَ تَغْضَبْ وَلَكَ الْجَنَّةُ",
+          "fr": "Un homme demanda au Prophète ﷺ de lui donner un conseil. Il lui dit : Ne te mets pas en colère. L'homme répéta sa question plusieurs fois et le Prophète répondit à chaque fois : Ne te mets pas en colère.",
+          "source": "Rapporté par Al-Boukhari" },
+
+        { "num": 17, "titre": "La bonté en toute chose",
+          "arabe": "إِنَّ اللهَ كَتَبَ الإِحْسَانَ عَلَى كُلِّ شَيْءٍ",
+          "fr": "Allah a prescrit l'excellence en toute chose. Donc si vous tuez, tuez bien ; et si vous égorgez, égorgez bien : que l'un d'entre vous affûte son couteau et allège les souffrances de l'animal qu'il égorge.",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 18, "titre": "Craindre Allah partout",
+          "arabe": "اتَّقِ اللهَ حَيْثُمَا كُنْتَ وَأَتْبِعِ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا",
+          "fr": "Crains Allah où que tu sois. Fais suivre la mauvaise action d'une bonne, elle l'effacera. Et comporte-toi bien avec les gens.",
+          "source": "Rapporté par At-Tirmidhi" },
+
+        { "num": 19, "titre": "La protection d'Allah",
+          "arabe": "احْفَظِ اللهَ يَحْفَظْكَ",
+          "fr": "Préserve (les commandements d') Allah et Il te préservera. Préserve (les commandements d') Allah et tu Le trouveras devant toi. Reconnais Allah dans la prospérité et Il te reconnaîtra dans l'adversité.",
+          "source": "Rapporté par At-Tirmidhi" },
+
+        { "num": 20, "titre": "La pudeur",
+          "arabe": "اسْتَحْيِ مِنَ اللهِ كَمَا تَسْتَحْيِي مِنْ رَجُلٍ صَالِحٍ مِنْ قَوْمِكَ",
+          "fr": "Aie honte devant Allah comme tu aurais honte devant un homme vertueux de ton peuple. Parmi ce que les gens ont retenu des paroles des premiers prophètes : Si tu n'as pas honte, fais ce que tu veux.",
+          "source": "Rapporté par Al-Boukhari" },
+
+        { "num": 21, "titre": "L'istiqama",
+          "arabe": "قُلْ آمَنْتُ بِاللهِ ثُمَّ اسْتَقِمْ",
+          "fr": "Dis : Je crois en Allah, puis reste droit (sur la voie droite).",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 22, "titre": "La voie du paradis",
+          "arabe": "كُلُّ أُمَّتِي يَدْخُلُونَ الْجَنَّةَ إِلاَّ مَنْ أَبَى",
+          "fr": "Toute ma communauté entrera au Paradis, sauf ceux qui refusent. On demanda : Et qui refuse ? Il dit : Celui qui m'obéit entrera au Paradis et celui qui me désobéit a refusé.",
+          "source": "Rapporté par Al-Boukhari" },
+
+        { "num": 23, "titre": "La pureté",
+          "arabe": "الطَّهُورُ شَطْرُ الإِيمَانِ",
+          "fr": "La pureté est la moitié de la foi. L'éloge d'Allah remplit la balance. La gloire d'Allah et Son éloge remplissent ce qui est entre le ciel et la terre. La prière est une lumière. L'aumône est une preuve. La patience est une clarté. Le Coran est un argument pour toi ou contre toi.",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 24, "titre"    : "L'interdiction de l'injustice",
+          "arabe": "يَا عِبَادِي إِنِّي حَرَّمْتُ الظُّلْمَ عَلَى نَفْسِي",
+          "fr": "Ô Mes serviteurs ! Je Me suis interdit l'injustice et Je vous l'ai interdite entre vous, donc ne vous faites pas d'injustice. Ô Mes serviteurs ! Vous êtes tous égarés sauf ceux que J'ai guidés, donc demandez-Moi la guidance et Je vous guiderai.",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 25, "titre": "La charité",
+          "arabe": "كُلُّ سُلاَمَى مِنَ النَّاسِ عَلَيْهِ صَدَقَةٌ كُلَّ يَوْمٍ",
+          "fr": "Chaque articulation des gens est astreinte à faire une aumône chaque jour où le soleil se lève. Rendre justice entre deux personnes est une aumône. Aider quelqu'un à monter sur sa monture ou à y hisser ses bagages est une aumône. Une bonne parole est une aumône. Chaque pas que l'on fait en allant à la prière est une aumône. Ôter une chose nuisible du chemin est une aumône.",
+          "source"  : "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 26, "titre": "La réconciliation",
+          "arabe": "كُلُّ عَمَلِ ابْنِ آدَمَ يُضَاعَفُ الْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا",
+          "fr": "Toute action du fils d'Adam est multipliée : la bonne action est récompensée dix fois sa pareille et jusqu'à sept cents fois. Allah dit : Sauf le jeûne, car il est pour Moi et C'est Moi qui en donnerai la récompense. Il délaisse sa passion et sa nourriture pour Moi.",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 27, "titre": "La droiture",
+          "arabe": "الْبِرُّ حُسْنُ الْخُلُقِ",
+          "fr": "La vertu est la bonne moralité et le péché est ce qui fait douter ton cœur et dont tu crains que les gens en aient connaissance.",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 28, "titre": "Les bonnes œuvres",
+          "arabe": "عَلَيْكَ بِتَقْوَى اللهِ حَيْثُمَا كُنْتَ",
+          "fr": "Je te recommande la piété envers Allah où que tu sois, de faire suivre la mauvaise action d'une bonne qui l'effacera, et de traiter les gens avec une bonne moralité.",
+          "source": "Rapporté par At-Tirmidhi" },
+
+        { "num": 29, "titre": "La voie des musulmans",
+          "arabe": "مَنْ قَالَ سُبْحَانَ اللهِ وَبِحَمْدِهِ فِي يَوْمٍ مِائَةَ مَرَّةٍ",
+          "fr": "Celui qui dit Soubhana Allah wa bihamdih cent fois par jour, ses péchés seront effacés, même s'ils étaient aussi nombreux que l'écume de la mer.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 30, "titre": "Les limites d'Allah",
+          "arabe": "إِنَّ اللهَ فَرَضَ فَرَائِضَ فَلاَ تُضَيِّعُوهَا",
+          "fr": "Allah a imposé des obligations, ne les négligez pas. Il a établi des limites, ne les franchissez pas. Il a interdit des choses, ne les violez pas. Il a gardé le silence sur des choses — par miséricorde pour vous et non par oubli — ne les cherchez pas.",
+          "source": "Rapporté par Ad-Daraqoutni" },
+
+        { "num": 31, "titre": "Le détachement du monde",
+          "arabe": "كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ",
+          "fr": "Sois dans ce monde comme si tu étais un étranger ou un voyageur de passage.",
+          "source"  : "Rapporté par Al-Boukhari" },
+
+        { "num": 32, "titre": "Ne pas nuire",
+          "arabe": "لاَ ضَرَرَ وَلاَ ضِرَارَ",
+          "fr": "Nul ne doit causer de tort ni être victime d'un tort.",
+          "source": "Rapporté par Ibn Mâja et Ad-Daraqoutni" },
+
+        { "num": 33, "titre": "La charge de la preuve",
+          "arabe": "لَوْ يُعْطَى النَّاسُ بِدَعْوَاهُمْ",
+          "fr": "Si l'on accordait aux gens ce qu'ils réclament, certains prendraient les biens et le sang des autres. La preuve incombe au demandeur et le serment à celui qui nie.",
+          "source": "Rapporté par Al-Bayhaqî" },
+
+        { "num": 34, "titre": "Changer le mal",
+          "arabe": "مَنْ رَأَى مِنْكُمْ مُنْكَراً فَلْيُغَيِّرْهُ بِيَدِهِ",
+          "fr": "Quiconque parmi vous voit un acte répréhensible doit le changer de la main ; s'il ne peut pas, de la langue ; s'il ne peut pas, du cœur — et c'est là le degré le plus faible de la foi.",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 35, "titre": "L'égalité entre musulmans",
+          "arabe": "لاَ تَحَاسَدُوا وَلاَ تَنَاجَشُوا وَلاَ تَبَاغَضُوا",
+          "fr": "Ne vous jalousez pas, ne vous surenchérissez pas, ne vous haïssez pas, ne vous tournez pas le dos, et ne vendez pas par-dessus la vente de votre frère. Soyez, ô serviteurs d'Allah, des frères ! Le musulman est le frère du musulman : il ne lui fait pas d'injustice, ne l'abandonne pas, ne le ment pas et ne le méprise pas.",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 36, "titre": "Alléger le fardeau",
+          "arabe": "مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا",
+          "fr": "Quiconque soulage un croyant d'une détresse de ce monde, Allah le soulagera d'une détresse parmi les détresses du Jour de la Résurrection. Quiconque facilite la situation de quelqu'un dans la gêne, Allah lui facilitera les choses dans ce monde et dans l'au-delà.",
+          "source": "Rapporté par Mouslim" },
+
+        { "num": 37, "titre": "La récompense des actes",
+          "arabe": "إِنَّ اللهَ كَتَبَ الْحَسَنَاتِ وَالسَّيِّئَاتِ",
+          "fr": "Allah a enregistré les bonnes et les mauvaises actions. Puis Il a expliqué cela : Quiconque a l'intention de faire une bonne action et ne la fait pas, Allah l'enregistre pour lui comme une bonne action entière. Quiconque a l'intention de faire une bonne action et la fait, Allah l'enregistre pour lui de dix à sept cents fois sa pareille et plus encore.",
+          "source": "Rapporté par Al-Boukhari et Mouslim" },
+
+        { "num": 38, "titre": "La proximité d'Allah",
+          "arabe": "مَنْ عَادَى لِي وَلِيّاً فَقَدْ آذَنْتُهُ بِالْحَرْبِ",
+          "fr": "Quiconque prend pour ennemi un de Mes amis proches, Je lui déclare la guerre. Mon serviteur ne s'approche de Moi par rien de plus aimé que ce que Je lui ai imposé. Mon serviteur ne cesse de s'approcher de Moi par les œuvres surérogatoires jusqu'à ce que Je l'aime. Quand Je l'aime, Je suis son ouïe par laquelle il entend, sa vue par laquelle il voit...",
+          "source": "Rapporté par Al-Boukhari" },
+
+        { "num": 39, "titre": "L'indulgence",
+          "arabe": "إِنَّ اللهَ تَجَاوَزَ عَنْ أُمَّتِي الْخَطَأَ وَالنِّسْيَانَ",
+          "fr": "Allah a pardonné à ma communauté les erreurs, les oublis et ce à quoi elle est contrainte.",
+          "source": "Rapporté par Ibn Mâja" },
+
+        { "num": 40, "titre": "L'humilité",
+          "arabe": "كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ",
+          "fr": "Sois dans ce monde comme si tu étais un étranger ou quelqu'un qui est de passage. Et compte-toi parmi les habitants des tombes. Si tu atteins le soir, n'attends pas le matin. Si tu atteins le matin, n'attends pas le soir. Profite de ta santé avant ta maladie et de ta vie avant ta mort.",
+          "source": "Rapporté par Al-Boukhari" },
+
+        { "num": 41, "titre": "Le maître des demandes",
+          "arabe": "لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى تَكُونَ هَوَاهُ تَبَعاً لِمَا جِئْتُ بِهِ",
+          "fr": "Aucun d'entre vous n'est (vraiment) croyant jusqu'à ce que son désir soit conforme à ce que j'ai apporté.",
+          "source": "Rapporté par An-Nawawi dans Al-Arbaïn" },
+
+        { "num": 42, "titre": "L'ampleur de la miséricorde d'Allah",
+          "arabe": "قَالَ اللهُ تَعَالَى: يَا ابْنَ آدَمَ إِنَّكَ مَا دَعَوْتَنِي وَرَجَوْتَنِي غَفَرْتُ لَكَ",
+          "fr": "Allah a dit : Ô fils d'Adam ! Tant que tu M'invoques et que tu espères en Moi, Je te pardonne ce que tu as fait et cela ne M'importe pas. Ô fils d'Adam ! Même si tes péchés atteignaient les nuages du ciel et que tu Me demandais ensuite pardon, Je te pardonnerais. Ô fils d'Adam ! Si tu venais à Moi avec des péchés qui rempliraient la terre et que tu Me rencontrais sans M'associer quoi que ce soit, Je te viendrais avec autant de pardon.",
+          "source": "Rapporté par At-Tirmidhi" }
+    ]
+
+}

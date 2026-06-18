@@ -1,0 +1,277 @@
+
+
+.hadith-liste-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.hadith-liste-titre {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #1a3a2e;
+}
+
+.hadith-liste-sous {
+    font-size: 0.82rem;
+    color: #36A37C;
+    font-weight: 500;
+    margin-top: 2px;
+}
+
+.hadith-badge-total {
+    background: #36A37C;
+    color: white;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 5px 14px;
+    border-radius: 20px;
+}
+
+
+.ligne-hadith {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.12s;
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    gap: 14px;
+}
+
+.ligne-hadith:hover {
+    background: rgba(54,163,124,0.1);
+    transform: translateX(4px);
+}
+
+.ligne-hadith-gauche {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex: 1;
+}
+
+.hadith-num {
+    min-width: 36px;
+    height: 36px;
+    background: #1a3a2e;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.hadith-titre {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.icone-lire-hadith {
+    color: #36A37C;
+    font-size: 1rem;
+    opacity: 0.7;
+    transition: opacity 0.2s, transform 0.2s;
+}
+
+.ligne-hadith:hover .icone-lire-hadith {
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+
+.hadith-detail-wrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+}
+
+.hadith-detail-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+    background: #1a3a2e;
+    gap: 16px;
+    flex-shrink: 0;
+}
+
+.hadith-detail-titre-zone {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    justify-content: center;
+}
+
+.hadith-detail-titre {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.hadith-detail-source {
+    font-size: 0.72rem;
+    color: #36A37C;
+}
+
+
+.hadith-audio-zone {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px;
+    background: #0d2318;
+    border-bottom: 2px solid #36A37C;
+    flex-shrink: 0;
+}
+
+.hadith-audio-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: rgba(255,255,255,0.8);
+    font-size: 0.82rem;
+    min-width: 200px;
+    flex-shrink: 0;
+}
+
+.hadith-audio-icone {
+    color: #36A37C;
+    font-size: 1rem;
+}
+
+
+.hadith-detail-corps {
+    flex: 1;
+    overflow-y: auto;
+    padding: 28px 32px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.hadith-detail-corps::-webkit-scrollbar { width: 5px; }
+.hadith-detail-corps::-webkit-scrollbar-thumb { background: #36A37C55; border-radius: 4px; }
+
+
+.hadith-arabe-bloc {
+    background: linear-gradient(135deg, #1a3a2e, #0d2318);
+    border-radius: 16px;
+    padding: 28px 32px;
+    text-align: center;
+    position: relative;
+}
+
+.hadith-arabe-bloc::before {
+    content: '"';
+    position: absolute;
+    top: 12px;
+    left: 20px;
+    font-size: 3rem;
+    color: rgba(54,163,124,0.3);
+    font-family: serif;
+    line-height: 1;
+}
+
+.hadith-arabe-texte {
+    font-family: 'Scheherazade New', 'Amiri', 'Traditional Arabic', serif;
+    font-size: 1.7rem;
+    color: #fff;
+    direction: rtl;
+    text-align: right;
+    line-height: 2;
+    letter-spacing: 0.01em;
+}
+
+
+.hadith-fr-bloc {
+    background: #f8f9fa;
+    border-radius: 14px;
+    padding: 20px 24px;
+    border-left: 4px solid #36A37C;
+}
+
+.hadith-fr-label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: #36A37C;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.hadith-fr-texte {
+    font-size: 0.95rem;
+    color: #1a1a1a;
+    line-height: 1.8;
+    font-style: italic;
+}
+
+
+.hadith-source-bloc {
+    font-size: 0.8rem;
+    color: #888;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    background: rgba(54,163,124,0.06);
+    border-radius: 8px;
+}
+
+.hadith-source-bloc i { color: #36A37C; }
+
+
+.hadith-nav-bas {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 24px;
+    background: #f8f9fa;
+    border-top: 1px solid #e8e8e8;
+    flex-shrink: 0;
+}
+
+.btn-hadith-nav {
+    background: #1a3a2e;
+    border: none;
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 9px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    transition: background 0.2s, transform 0.15s;
+}
+
+.btn-hadith-nav:hover:not(.disabled) {
+    background: #36A37C;
+    transform: scale(1.04);
+}
+
+.btn-hadith-nav.disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+.hadith-nav-compteur {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #1a3a2e;
+}
